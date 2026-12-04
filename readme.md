@@ -6,4 +6,5 @@ Page illustrating the functionalities: https://yascoma.github.io/fairlibjs/
 
 ## Reference
 Yasmmin, M. (2024). FAIRLibJS-Towards the fast and easy FAIR metadata annotation of serverless web applications.
+
 Link: https://www.techrxiv.org/doi/full/10.36227/techrxiv.170630210.06228477/v1
